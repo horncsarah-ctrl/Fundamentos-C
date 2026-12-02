@@ -86,11 +86,23 @@ Os exercícios podem ser organizados de acordo com as aulas e conteúdos estudad
 ```text
 Fundamentos-C/
 │
-├── Aula-01/ Introdução a Lógica da Programação e Fundamentos da Programação
-├── Aula-02/ Praticar o Raciocínio Lógico Aplicado em Algoritmos
-├── Aula-03/ Aprender o Uso de Operadores Relacionais e Estruturas de Seleção
-├── Aula-04/ Aprender Estruturas de Decisão e Condicionais
-└── README.md
+└── exercicios/
+    │
+    ├── exercicios_aula_1.c    # Aula 01 - Variáveis, entrada e saída de dados, operações matemáticas e manipulação de strings
+    ├── exercicios_aula_2.c    # Aula 02 - Raciocínio lógico, cálculos matemáticos, médias, porcentagens e conversões
+    ├── exercicios_aula_3.c    # Aula 03 - Operadores relacionais, estruturas condicionais (if/else) e comparação de valores
+    ├── exercicios_aula_4.c    # Aula 04 - Estruturas de decisão, condicionais encadeadas e tomada de decisões
+    ├── exercicios_aula_5.c    # Aula 05 - Operadores lógicos (AND, OR) e condições compostas
+    ├── exercicios_aula_6.c    # Aula 06 - Estrutura de seleção SWITCH/CASE
+    ├── exercicios_aula_7.c    # WHILE, acumuladores, contadores, flags e estruturas de repetição
+    ├── exercicios_aula_8.c    # FOR, somatórios, fatoriais, médias e sequências numéricas
+    ├── exercicios_aula_9.c    # DO WHILE, validação de dados e repetição controlada por condição
+    ├── exercicios_aula_10.c   # Aula 09 - Vetores, manipulação de elementos e operações com arrays
+    ├── exercicios_aula_11.c   # Aula 10 - Pesquisa sequencial
+    ├── exercicios_aula_12.c   # Aula 11 - Ordenação de vetores
+    ├── exercicios_aula_13.c   # Pesquisa binária
+    ├── exercicios_aula_14.c   # Aula 12 - Matrizes e operações com matrizes
+    └── exercicios_aula_15.c   # Aula 12 - Structs, registros e cadastro de dados
 ```
 
 ## 🌱 Evolução
